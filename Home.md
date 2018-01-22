@@ -57,4 +57,4 @@ Download Git Desktop from https://desktop.github.com/. It is similar to Git Desk
 ![ionic installation](https://github.com/gani938/code-cracker/blob/master/Documentation/ionic.PNG)
 
 
-Note: All the instruction listed for installation is meant for Windows OS only.
+Note: All the instructions listed for installation is meant for Windows OS only.
