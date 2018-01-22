@@ -1,3 +1,6 @@
+# Installed Softwares
+### Git Desktop
+
 ![git desktop](https://github.com/gani938/code-cracker/blob/master/Documentation/git%20desktop.PNG)
 ![git shell](https://github.com/gani938/code-cracker/blob/master/Documentation/GIT%20SHELL.PNG)
 ![android installation](https://github.com/gani938/code-cracker/blob/master/Documentation/android%20inst.PNG)
