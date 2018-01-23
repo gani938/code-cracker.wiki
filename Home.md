@@ -14,6 +14,12 @@ Download Git Desktop from https://desktop.github.com/. It is similar to Git Desk
 
 ![git shell](https://github.com/gani938/code-cracker/blob/master/Documentation/GIT%20SHELL.PNG)
 
+### Zenhub
+1. Its is a chrome extension for github.
+2. Go to https://www.zenhub.io/ and add the zenhub plugin to chrome. After that it will ask to login using github.
+3. Grant permissions and you are done.
+4. This tool helps in project management like creating epics, milestones, issues etc and these can be tracked easily.
+
 ### Brackets Installation
 1. Download Git Desktop from http://brackets.io/.
 2. Proceed with the installation.
